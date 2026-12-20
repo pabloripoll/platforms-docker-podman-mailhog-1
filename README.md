@@ -14,7 +14,7 @@
 
 ## Included Platforms
 
-- DATABASE: [MAILHOG 1.0](./platforms/mailhog-1/README.md)
+- Mail Sandbox: [MAILHOG 1+](./platforms/mailhog-1/README.md)
 <br>
 
 ## Index Of Content
